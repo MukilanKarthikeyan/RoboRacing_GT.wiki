@@ -1,0 +1,17 @@
+
+# January 28, 2024 
+### **Team Meeting Notes:**
+Members: Mukilan, Aditya, Ava, Santi
+
+Mukilan:
+
+Aditya:
+
+Ava:
+
+Santi: 
+
+
+### **Action Items:**
+| Task                 | Current Status | Date Assigned | Suspense Date | Resolved Date
+| -------------        | -------------  | ------------- | ------------- | ------------- 
