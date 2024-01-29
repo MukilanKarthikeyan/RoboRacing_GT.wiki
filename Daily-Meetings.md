@@ -11,7 +11,8 @@ Aditya: Aditya: Stole Ava's job. Spline interpolation complete, outputs csv to a
 
 Ava: I worked on midline generation.
 
-Santi: 
+Santi: I cloned the CL2-UWaterloo/f1tenth_ws repo and built it with colcon. When replicating this, make sure to `sudo apt install ros-<distro>-ackermann-msgs` before building. To simulate the repo, we will need to get the simulation environment on the Jetson, then run any tools, such as pure_pursuit. I estimated the width of the Purdue Race Track to be about 20' wide.
+
 
 
 ### **Action Items:**
