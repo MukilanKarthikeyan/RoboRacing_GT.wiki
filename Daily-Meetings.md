@@ -5,7 +5,7 @@ Members: Mukilan, Aditya, Ava, Santi
 
 Mukilan:
 
-Aditya:
+Aditya: Aditya: Stole Ava's job. Spline interpolation complete, outputs csv to a file. Outputs outer (and inner) track spline, using width as parameter. source: https://www.youtube.com/watch?v=9_aJGUTePYo 
 
 Ava: I worked on midline generation.
 
