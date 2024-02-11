@@ -9,3 +9,4 @@ In order to properly run the lidar need to configure ros variables.
 we shall be using an arbitrarily picked ROS_DOMAIN_ID: 0
 have configured ros such that it is only visible to localhost thus no other device on the local network can see the system ROS2 topics, services, and actions.
 
+I have set up automatic configurations on shell startup in the scripts. in order to launch the lidar run the command: 
