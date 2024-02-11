@@ -10,3 +10,8 @@ we shall be using an arbitrarily picked ROS_DOMAIN_ID: 0
 have configured ros such that it is only visible to localhost thus no other device on the local network can see the system ROS2 topics, services, and actions.
 
 I have set up automatic configurations on shell startup in the scripts. in order to launch the lidar run the command: 
+
+
+
+RealSense depth camera d435
+https://intel.github.io/robot_devkit_doc/pages/rs_slam.html
