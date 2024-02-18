@@ -1,3 +1,9 @@
+# February 18, 2024 (S-18.02.2024) 
+### **Team Meeting Notes:**
+Members: Mukilan, Aditya, Ava
+
+Aditya - pure pursuit from https://github.com/AtsushiSakai/PythonRobotics/blob/master/PathTracking/pure_pursuit/pure_pursuit.py
+
 
 # January 28, 2024 (S-28.01.2024) 
 ### **Team Meeting Notes:**
