@@ -1,3 +1,20 @@
+[2024.02.19 T8:54]
+Learned that because the real sense d435 does not have an IMU must use an external one
+the D435i has everything needed for motion tracking integrated. (will use this for now, we do have an IMU that we can set up but will need to work on it as an external)
+
+Ros2 slam is poorly documented so I shall try to work with ros1 packages to get the 3d point clouds
+
+
+previous sourcing (in the .bashrc file)
+```
+export ISAAC_ROS_WS=/home/roboracing/workspaces/issac_ros-dev/
+source /opt/ros/foxy/setup.bash
+export ROS_DOMAIN_ID=0
+export ROS_LOCALHOST_ONLY=1
+source ~/roboracing-s2024/ros2_ws/install/.setup.bash
+
+```
+
 [2024.02.11 T5:15]
 Found an RPlidar a2 (need to double-check check model) on the old sedani robot. 
 I am setting up and running the lidar to run SLAM and see where we can go from there.
@@ -11,7 +28,6 @@ have configured ros such that it is only visible to localhost thus no other devi
 
 I have set up automatic configurations on shell startup in the scripts. in order to launch the lidar run the command: 
 
-
-
 RealSense depth camera d435
 https://intel.github.io/robot_devkit_doc/pages/rs_slam.html
+
