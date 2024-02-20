@@ -4,7 +4,14 @@ the D435i has everything needed for motion tracking integrated. (will use this f
 
 Ros2 slam is poorly documented so I shall try to work with ros1 packages to get the 3d point clouds
 
+MUST RUN:
+``` source /opt.ros/foxy/setup.bash ``` before ros commands
+now start the realsense camera with command 
+```
+ros2 launch realsense2_camera rs_launch.py
+```
 
+then hit ``` ros2 topic list``` on separate terminal to find all topics 
 previous sourcing (in the .bashrc file)
 ```
 export ISAAC_ROS_WS=/home/roboracing/workspaces/issac_ros-dev/
