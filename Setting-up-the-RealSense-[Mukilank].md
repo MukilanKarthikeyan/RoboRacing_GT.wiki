@@ -11,7 +11,7 @@ export ISAAC_ROS_WS=/home/roboracing/workspaces/issac_ros-dev/
 source /opt/ros/foxy/setup.bash
 export ROS_DOMAIN_ID=0
 export ROS_LOCALHOST_ONLY=1
-source ~/roboracing-s2024/ros2_ws/install/.setup.bash
+source ~/roboracing-s2024/ros2_ws/install/setup.bash
 
 ```
 
