@@ -1,3 +1,9 @@
+[2024.02.25 T]
+
+source ros 
+run realsense camera
+run rviz2
+
 [2024.02.19 T8:54]
 Learned that because the real sense d435 does not have an IMU must use an external one
 the D435i has everything needed for motion tracking integrated. (will use this for now, we do have an IMU that we can set up but will need to work on it as an external)
