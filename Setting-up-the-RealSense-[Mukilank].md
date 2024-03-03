@@ -1,3 +1,6 @@
+[2024.03.02]
+get rid of map error by changing the global variable to camera link
+to get images that are being published and view them on rviz2 add an image topic by clicking add going to by topic going to the camera and choosing the image node. same with the depth camera.
 [2024.02.25 T]
 
 source ros 
@@ -5,7 +8,7 @@ run realsense camera
 run rviz2
 
 [2024.02.19 T8:54]
-Learned that because the real sense d435 does not have an IMU must use an external one
+Learned that because the real sense d435 does not have an IMU, it must use an external one
 the D435i has everything needed for motion tracking integrated. (will use this for now, we do have an IMU that we can set up but will need to work on it as an external)
 
 Ros2 slam is poorly documented so I shall try to work with ros1 packages to get the 3d point clouds
