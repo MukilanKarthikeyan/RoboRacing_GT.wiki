@@ -1,11 +1,17 @@
 [2024.03.04]
 To run the subscriber 
 navigate to the workspace and run 
-```colcon build --packages-select rr_lane_detection_image```
+```
+colcon build --packages-select rr_lane_detection_image
+```
 and then source the setup files with 
-```. install/setup.bash```
+```
+. install/setup.bash
+```
 then to start and runt he package:
-```ros2 run rr_lane_detection_image listner```
+```
+ros2 run rr_lane_detection_image listner
+```
 or in the general case: ```ros2 run <package-name> <console-script>```
 
 
