@@ -8,12 +8,12 @@ and then source the setup files with
 ```
 . install/setup.bash
 ```
-then to start and runt he package:
+then to start and run the package:
 ```
 ros2 run rr_lane_detection_image listner
 ```
 or in the general case: ```ros2 run <package-name> <console-script>```
-
+ AND THE CAMERA WORKS! HELLO YEAH 
 
 [2024.03.03]
 get rid of map error by changing the global variable to camera link
