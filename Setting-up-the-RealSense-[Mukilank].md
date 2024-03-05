@@ -1,4 +1,15 @@
-[2024.03.02]
+[2024.03.04]
+To run the subscriber 
+navigate to the workspace and run 
+```colcon build --packages-select rr_lane_detection_image```
+and then source the setup files with 
+```. install/setup.bash```
+then to start and runt he package:
+```ros2 run rr_lane_detection_image listner```
+or in the general case: ```ros2 run <package-name> <console-script>```
+
+
+[2024.03.03]
 get rid of map error by changing the global variable to camera link
 to get images that are being published and view them on rviz2 add an image topic by clicking add going to by topic going to the camera and choosing the image node. same with the depth camera.
 [2024.02.25 T]
