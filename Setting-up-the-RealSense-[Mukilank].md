@@ -10,7 +10,7 @@ and then source the setup files with
 ```
 then to start and run the package:
 ```
-ros2 run rr_lane_detection_image listner
+ros2 run rr_lane_detection_image listener
 ```
 or in the general case: ```ros2 run <package-name> <console-script>```
  AND THE CAMERA WORKS! HELLO YEAH 
