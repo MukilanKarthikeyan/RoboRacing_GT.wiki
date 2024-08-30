@@ -14,3 +14,7 @@ https://github.com/RoboJackets/software-training-old/blob/main/Syllabus.md
 * instll issac ros sim and realsense
 
 
+
+
+setup jetpack 6: https://www.jetson-ai-lab.com/initial_setup_jon.html
+
