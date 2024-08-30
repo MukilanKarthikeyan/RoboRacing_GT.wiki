@@ -11,3 +11,14 @@ having issues with authentication dialogue not popping up -> forget network conn
 https://www.ucl.ac.uk/isd/how-to/connecting-to-eduroam-wi-fi-linux
 
 if trying to configure GTother please refer: https://portal.lawn.gatech.edu/register
+
+
+
+We will use the issac-ros to interface with realsense. 
+
+ISSAC ROS COMMON: https://nvidia-isaac-ros.github.io/concepts/docker_devenv/index.html#development-environment
+^ this is where the docker images/files and other usefule issac ros resources are located.
+ISSAC ROS DEV: https://nvidia-isaac-ros.github.io/concepts/docker_devenv/index.html#development-environment
+Dev Envioernment setup: https://nvidia-isaac-ros.github.io/getting_started/dev_env_setup.html
+realsense Setup: https://nvidia-isaac-ros.github.io/getting_started/hardware_setup/sensors/realsense_setup.html
+realsense SLAM: https://nvidia-isaac-ros.github.io/concepts/visual_slam/cuvslam/tutorial_realsense.html
