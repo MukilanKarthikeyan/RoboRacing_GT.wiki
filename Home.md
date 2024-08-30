@@ -17,4 +17,6 @@ https://github.com/RoboJackets/software-training-old/blob/main/Syllabus.md
 
 
 setup jetpack 6: https://www.jetson-ai-lab.com/initial_setup_jon.html
+uefi shoudl be greater than 36.3
 
+issue with jetpack6 not booting: enter uefi and check thrid line under "NVIDIA Orin NX developer KIT" and 'Not Specified" which owuld be the version number
