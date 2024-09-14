@@ -1,3 +1,5 @@
+Jetson Orin nano (aarch64)
+
 Jetpack 6 is out!
 what this means: easier jetson set up via host sd card and host computer.
 our setup process fall2023 was highly restricted by the lack of a large enough SD card (we only had 16gb needed 32gb). This issue could have been fixed with funding and saved the team 3 months worth of work as we tried alternatives. Located an old Samsung SSD from the MEZ and use a Linux boot to write to disk. Then configure through bios. However, a virtual machine running Linux could not flash os image to SSD because the SSD would restart and USB connections on the VM are not persistent meaning that they would disappear if "unplugged" and "replugged" so we had to locate a native Linux boot. Could dual boot but having already experienced RoboNav's dual boot situation where a computer had to be wiped because of Windows recovery key message, I decided not to sacrifice my computer. 
