@@ -24,3 +24,14 @@ ISSAC ROS DEV: https://nvidia-isaac-ros.github.io/concepts/docker_devenv/index.h
 Dev Envioernment setup: https://nvidia-isaac-ros.github.io/getting_started/dev_env_setup.html
 realsense Setup: https://nvidia-isaac-ros.github.io/getting_started/hardware_setup/sensors/realsense_setup.html
 realsense SLAM: https://nvidia-isaac-ros.github.io/concepts/visual_slam/cuvslam/tutorial_realsense.html
+
+
+
+
+
+https://nvidia-isaac-ros.github.io/getting_started/hardware_setup/sensors/realsense_setup.html
+https://nvidia-isaac-ros.github.io/getting_started/dev_env_setup.html
+https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html#installing-with-apt
+https://nvidia-isaac-ros.github.io/concepts/docker_devenv/index.html#development-environment
+https://www.jetson-ai-lab.com/initial_setup_jon.html#__tabbed_2_2
+https://docs.omniverse.nvidia.com/isaacsim/latest/installation/install_ros.html#isaac-sim-app-install-native-ros
